@@ -1,0 +1,124 @@
+<!doctype html>
+
+<html lang=en>
+
+<link href=/icon.svg     rel=icon type=image/svg+xml>
+<link href=/icon-16.png  rel=icon sizes=16x16>
+<link href=/icon-32.png  rel=icon sizes=32x32>
+<link href=/icon-180.png rel=apple-touch-icon>
+
+<link href=/feeds/atom rel=alternate type=application/atom+xml>
+<link href=/feeds/rss  rel=alternate type=application/rss+xml>
+<link href=/feeds/json rel=alternate type=application/json>
+
+<title>Code Golf</title>
+
+
+
+
+<meta name=description  content="Code Golf is a game designed to let you show off your code-fu by solving problems in the least number of characters.">
+<meta name=theme-color  content=#343A40>
+<meta name=twitter:card content=summary>
+<meta name=viewport     content="width=device-width">
+
+<meta property=og:description  content="Code Golf is a game designed to let you show off your code-fu by solving problems in the least number of characters.">
+<meta property=og:image        content="https://code.golf/icon-180.png">
+<meta property=og:image:width  content=200>
+<meta property=og:image:height content=200>
+<meta property=og:title        content="Code Golf">
+<meta property=og:url          content="https://code.golf/scores/all-holes/all-langs/all">
+
+<script id=langs type=application/json>{"05ab1e":["05AB1E","05ab1e"],"algol-68":["ALGOL 68","algol-68"],"apl":["APL","apl"],"arkscript":["ArkScript","arkscript"],"arturo":["Arturo","arturo"],"assembly":["Assembly","assembly"],"awk":["AWK","awk"],"bash":["Bash","bash"],"basic":["BASIC","basic"],"befunge":["Befunge","befunge"],"berry":["Berry","berry"],"bqn":["BQN","bqn"],"brainfuck":["brainfuck","brainfuck"],"c":["C","c"],"c-sharp":["C#","c-sharp"],"civet":["Civet","civet"],"cjam":["CJam","cjam"],"clojure":["Clojure","clojure"],"cobol":["COBOL","cobol"],"coconut":["Coconut","coconut"],"coffeescript":["CoffeeScript","coffeescript"],"common-lisp":["Common Lisp","common-lisp"],"cpp":["C++","cpp"],"crystal":["Crystal","crystal"],"d":["D","d"],"dart":["Dart","dart"],"egel":["Egel","egel"],"elixir":["Elixir","elixir"],"erlang":["Erlang","erlang"],"f-sharp":["F#","f-sharp"],"factor":["Factor","factor"],"fennel":["Fennel","fennel"],"fish":["\u003e\u003c\u003e","fish"],"forth":["Forth","forth"],"fortran":["Fortran","fortran"],"gleam":["Gleam","gleam"],"go":["Go","go"],"golfscript":["GolfScript","golfscript"],"groovy":["Groovy","groovy"],"harbour":["Harbour","harbour"],"hare":["Hare","hare"],"haskell":["Haskell","haskell"],"haxe":["Haxe","haxe"],"hexagony":["Hexagony","hexagony"],"hush":["Hush","hush"],"hy":["Hy","hy"],"iogii":["iogii","iogii"],"j":["J","j"],"janet":["Janet","janet"],"java":["Java","java"],"javascript":["JavaScript","javascript"],"jq":["jq","jq"],"julia":["Julia","julia"],"k":["K","k"],"knight":["Knight","knight"],"kotlin":["Kotlin","kotlin"],"lean":["Lean","lean"],"lily":["Lily","lily"],"lua":["Lua","lua"],"luau":["Luau","luau"],"nim":["Nim","nim"],"ocaml":["OCaml","ocaml"],"odin":["Odin","odin"],"pascal":["Pascal","pascal"],"perl":["Perl","perl"],"php":["PHP","php"],"picat":["Picat","picat"],"powershell":["PowerShell","powershell"],"prolog":["Prolog","prolog"],"python":["Python","python"],"qore":["Qore","qore"],"r":["R","r"],"racket":["Racket","racket"],"raku":["Raku","raku"],"rebol":["Rebol","rebol"],"rexx":["Rexx","rexx"],"rockstar":["Rockstar","rockstar"],"ruby":["Ruby","ruby"],"rust":["Rust","rust"],"scala":["Scala","scala"],"scheme":["Scheme","scheme"],"sed":["sed","sed"],"sql":["SQL","sql"],"squirrel":["Squirrel","squirrel"],"stax":["Stax","stax"],"swift":["Swift","swift"],"tcl":["Tcl","tcl"],"tex":["TeX","tex"],"uiua":["Uiua","uiua"],"umka":["Umka","umka"],"v":["V","v"],"vala":["Vala","vala"],"viml":["VimL","viml"],"vyxal":["Vyxal","vyxal"],"wren":["Wren","wren"],"zig":["Zig","zig"],"zuzuscript":["ZuzuScript","zuzuscript"]}</script>
+<script id=holes type=application/json>{"12-days-of-christmas":["12 Days of Christmas","12-days-of-christmas"],"24-game":["24 Game","24-game"],"99-bottles-of-beer":["99 Bottles of Beer","99-bottles-of-beer"],"abundant-numbers":["Abundant Numbers","abundant-numbers"],"abundant-numbers-long":["Abundant Numbers (Long)","abundant-numbers-long"],"alphabetic-numbers":["Alphabetic Numbers","alphabetic-numbers"],"apérys-constant":["Apéry’s Constant","apérys-constant"],"arabic-to-roman":["Arabic to Roman","arabic-to-roman"],"arithmetic-numbers":["Arithmetic Numbers","arithmetic-numbers"],"arrows":["Arrows","arrows"],"ascending-primes":["Ascending Primes","ascending-primes"],"ascii-table":["ASCII Table","ascii-table"],"billiards":["Billiards","billiards"],"binary-lambda-calculus":["Binary Lambda Calculus","binary-lambda-calculus"],"blackjack-dealer":["Blackjack Dealer","blackjack-dealer"],"box-plot":["Box Plot","box-plot"],"brainfuck":["brainfuck","brainfuck"],"calendar":["Calendar","calendar"],"card-number-validation":["Card Number Validation","card-number-validation"],"catalan-numbers":["Catalan Numbers","catalan-numbers"],"catalans-constant":["Catalan’s Constant","catalans-constant"],"chess-move-validation":["Chess Move Validation","chess-move-validation"],"chess960-decoder":["Chess960 Decoder","chess960-decoder"],"chess960-encoder":["Chess960 Encoder","chess960-encoder"],"christmas-trees":["Christmas Trees","christmas-trees"],"collatz":["Collatz","collatz"],"connect-four":["Connect Four","connect-four"],"continued-fractions":["Continued Fractions","continued-fractions"],"crossword":["Crossword","crossword"],"css-colors":["CSS Colors","css-colors"],"css-colors-inverse":["CSS Colors (Inverse)","css-colors-inverse"],"css-grid":["CSS Grid","css-grid"],"cubes":["Cubes","cubes"],"day-of-week":["Day of Week","day-of-week"],"deviccis-tesseract-constant":["DeVicci’s Tesseract Constant","deviccis-tesseract-constant"],"dfa-simulator":["DFA Simulator","dfa-simulator"],"diamonds":["Diamonds","diamonds"],"divisors":["Divisors","divisors"],"dragon-curve":["Dragon Curve","dragon-curve"],"ellipse-perimeters":["Ellipse Perimeters","ellipse-perimeters"],"emirp-numbers":["Emirp Numbers","emirp-numbers"],"emirp-numbers-long":["Emirp Numbers (Long)","emirp-numbers-long"],"emojify":["Emojify","emojify"],"evil-numbers":["Evil Numbers","evil-numbers"],"evil-numbers-long":["Evil Numbers (Long)","evil-numbers-long"],"factorial-factorisation":["Factorial Factorisation","factorial-factorisation"],"farey-sequence":["Farey Sequence","farey-sequence"],"fibonacci":["Fibonacci","fibonacci"],"fizz-buzz":["Fizz Buzz","fizz-buzz"],"flags":["Flags","flags"],"floyd-steinberg-dithering":["Floyd-Steinberg Dithering","floyd-steinberg-dithering"],"foo-fizz-buzz-bar":["Foo Fizz Buzz Bar","foo-fizz-buzz-bar"],"forsyth-edwards-notation":["Forsyth–Edwards Notation","forsyth-edwards-notation"],"fractions":["Fractions","fractions"],"game-of-life":["Game of Life","game-of-life"],"gijswijts-sequence":["Gijswijt’s Sequence","gijswijts-sequence"],"gps-satellite-identification":["GPS Satellite Identification","gps-satellite-identification"],"gray-code-decoder":["Gray Code Decoder","gray-code-decoder"],"gray-code-encoder":["Gray Code Encoder","gray-code-encoder"],"happy-numbers":["Happy Numbers","happy-numbers"],"happy-numbers-long":["Happy Numbers (Long)","happy-numbers-long"],"hexagonal-spiral":["Hexagonal Spiral","hexagonal-spiral"],"hexdump":["Hexdump","hexdump"],"highly-composite-numbers":["Highly Composite Numbers","highly-composite-numbers"],"hilbert-curve":["Hilbert Curve","hilbert-curve"],"huffman-encoder":["Huffman Encoder","huffman-encoder"],"intersection":["Intersection","intersection"],"inventory-sequence":["Inventory Sequence","inventory-sequence"],"isbn":["ISBN","isbn"],"jacobi-symbol":["Jacobi Symbol","jacobi-symbol"],"kaprekar-numbers":["Kaprekar Numbers","kaprekar-numbers"],"kolakoski-constant":["Kolakoski Constant","kolakoski-constant"],"kolakoski-sequence":["Kolakoski Sequence","kolakoski-sequence"],"langtons-ant":["Langton’s Ant","langtons-ant"],"leap-years":["Leap Years","leap-years"],"levenshtein-distance":["Levenshtein Distance","levenshtein-distance"],"leyland-numbers":["Leyland Numbers","leyland-numbers"],"ln-2":["ln 2","ln-2"],"look-and-say":["Look and Say","look-and-say"],"lucky-numbers":["Lucky Numbers","lucky-numbers"],"lucky-tickets":["Lucky Tickets","lucky-tickets"],"lyndon-factorization":["Lyndon Factorization","lyndon-factorization"],"mahjong":["Mahjong","mahjong"],"mandelbrot":["Mandelbrot","mandelbrot"],"maze":["Maze","maze"],"medal-tally":["Medal Tally","medal-tally"],"minesweeper":["Minesweeper","minesweeper"],"morse-decoder":["Morse Decoder","morse-decoder"],"morse-encoder":["Morse Encoder","morse-encoder"],"multitap-input":["Multitap Input","multitap-input"],"musical-chords":["Musical Chords","musical-chords"],"n-queens":["N Queens","n-queens"],"narcissistic-numbers":["Narcissistic Numbers","narcissistic-numbers"],"nfa-simulator":["NFA Simulator","nfa-simulator"],"nim":["Nim","nim"],"niven-numbers":["Niven Numbers","niven-numbers"],"niven-numbers-long":["Niven Numbers (Long)","niven-numbers-long"],"number-spiral":["Number Spiral","number-spiral"],"numbrix":["Numbrix","numbrix"],"odd-polyomino-tiling":["Odd Polyomino Tiling","odd-polyomino-tiling"],"odious-numbers":["Odious Numbers","odious-numbers"],"odious-numbers-long":["Odious Numbers (Long)","odious-numbers-long"],"ordinal-numbers":["Ordinal Numbers","ordinal-numbers"],"p-adic-expansion":["p-adic Expansion","p-adic-expansion"],"palindromemordnilap":["PalindromemordnilaP","palindromemordnilap"],"pangram-grep":["Pangram Grep","pangram-grep"],"partition-numbers":["Partition Numbers","partition-numbers"],"pascals-triangle":["Pascal’s Triangle","pascals-triangle"],"pernicious-numbers":["Pernicious Numbers","pernicious-numbers"],"pernicious-numbers-long":["Pernicious Numbers (Long)","pernicious-numbers-long"],"poker":["Poker","poker"],"polygon-triangulations":["Polygon Triangulations","polygon-triangulations"],"polyominoes":["Polyominoes","polyominoes"],"prime-numbers":["Prime Numbers","prime-numbers"],"prime-numbers-long":["Prime Numbers (Long)","prime-numbers-long"],"proximity-grid":["Proximity Grid","proximity-grid"],"qr-decoder":["QR Decoder","qr-decoder"],"qr-encoder":["QR Encoder","qr-encoder"],"quadratic-formula":["Quadratic Formula","quadratic-formula"],"quine":["Quine","quine"],"recamán":["Recamán","recamán"],"rectangle-fill":["Rectangle Fill","rectangle-fill"],"repeating-decimals":["Repeating Decimals","repeating-decimals"],"reverse-polish-notation":["Reverse Polish Notation","reverse-polish-notation"],"reversi":["Reversi","reversi"],"rijndael-s-box":["Rijndael S-box","rijndael-s-box"],"rock-paper-scissors-spock-lizard":["Rock-paper-scissors-Spock-lizard","rock-paper-scissors-spock-lizard"],"roman-to-arabic":["Roman to Arabic","roman-to-arabic"],"rot13":["ROT13","rot13"],"rule-110":["Rule 110","rule-110"],"scrambled-sort":["Scrambled Sort","scrambled-sort"],"semiprime-numbers":["Semiprime Numbers","semiprime-numbers"],"set":["Set","set"],"seven-segment":["Seven Segment","seven-segment"],"si-units":["SI Units","si-units"],"sierpiński-triangle":["Sierpiński Triangle","sierpiński-triangle"],"significant-figures":["Significant Figures","significant-figures"],"smith-numbers":["Smith Numbers","smith-numbers"],"smooth-numbers":["Smooth Numbers","smooth-numbers"],"snake":["Snake","snake"],"spelling-numbers":["Spelling Numbers","spelling-numbers"],"sphenic-numbers":["Sphenic Numbers","sphenic-numbers"],"star-battle":["Star Battle","star-battle"],"star-wars-gpt":["Star Wars GPT","star-wars-gpt"],"star-wars-opening-crawl":["Star Wars Opening Crawl","star-wars-opening-crawl"],"sudoku":["Sudoku","sudoku"],"sudoku-fill-in":["Sudoku (Fill-in)","sudoku-fill-in"],"suit-up":["Suit Up","suit-up"],"taxicab-numbers":["Taxicab Numbers","taxicab-numbers"],"ten-pin-bowling":["Ten-pin Bowling","ten-pin-bowling"],"thue-morse-constant":["Thue–Morse Constant","thue-morse-constant"],"tic-tac-toe":["Tic-tac-toe","tic-tac-toe"],"time-distance":["Time Distance","time-distance"],"tongue-twisters":["Tongue-twisters","tongue-twisters"],"topological-sort":["Topological Sort","topological-sort"],"tower-of-hanoi":["Tower of Hanoi","tower-of-hanoi"],"transpose-sentence":["Transpose Sentence","transpose-sentence"],"triangular-numbers":["Triangular Numbers","triangular-numbers"],"trinomial-triangle":["Trinomial Triangle","trinomial-triangle"],"turtle":["Turtle","turtle"],"tutorial":["Tutorial","tutorial"],"ulam-sequence":["Ulam Sequence","ulam-sequence"],"united-states":["United States","united-states"],"vampire-numbers":["Vampire Numbers","vampire-numbers"],"van-eck-sequence":["Van Eck Sequence","van-eck-sequence"],"whitespace":["Whitespace","whitespace"],"yellowstone-permutation":["Yellowstone Permutation","yellowstone-permutation"],"zeckendorf-representation":["Zeckendorf Representation","zeckendorf-representation"],"zodiac-signs":["Zodiac Signs","zodiac-signs"],"γ":["γ","γ","gamma"],"λ":["λ","λ","lambda"],"π":["π","π","pi"],"τ":["τ","τ","tau"],"φ":["φ","φ","phi"],"√2":["√2","√2","sqrt-2"],"𝑒":["𝑒","𝑒","e"]}</script>
+
+<link rel=stylesheet href="/assets/css/common/base-56362325.css">
+<link rel=stylesheet href="/assets/css/common/light-2V2AUMUL.css">
+<link rel=stylesheet href="/assets/css/common/dark-OKGUPM3T.css" media="(prefers-color-scheme:dark)">
+
+
+
+
+<script nonce="UHNHVGJ4TLQ2FPNBRKUTGHYE4L" src="/assets/js/base-TGRIXAYZ.js" type=module></script>
+
+
+
+<script id=dark-mode-media-query type=application/json>"(prefers-color-scheme: dark)"</script>
+
+<dialog closedby=any id=search-nav-dialog>
+    <form id=search-nav-form>
+        <div>
+            <input placeholder="Search holes, #langs, @golfers..." id=search-nav-input autocomplete=off>
+            <ul id=search-nav-results></ul>
+        </div>
+        <div class=hint>Ctrl+P again to print, arrows/tab to navigate results, Enter to confirm, Ctrl+Enter to open in new tab.</div>
+    </form>
+</dialog>
+
+<header id=site-header>
+    <nav>
+        <a 
+            href=/ title=Home>
+            <svg><use href="/assets/svg/logo-GMBRZDJL.svg#a"></use></svg>
+        </a>
+        <a 
+            href=/about title=About>
+            <svg class="thin"><use href="/assets/svg/question-circle-A3CAC2RK.svg#a"></use></svg>
+            <span class=wide>About</span>
+        </a>
+        <a 
+            href=/ideas title=Ideas>
+            <svg class="thin"><use href="/assets/svg/lightbulb-light-7JCDODGO.svg#a"></use></svg>
+            <span class=wide>Ideas</span>
+        </a>
+        
+        <a 
+            href=/recent/solutions/all/all/bytes title=Recent>
+            <svg class="thin"><use href="/assets/svg/clock-WOCTLZQM.svg#a"></use></svg>
+            <span class=wide>Recent</span>
+        </a>
+        <a 
+            href=/rankings/holes/all/all/bytes title=Rankings>
+            <svg class="thin"><use href="/assets/svg/trophy-L44P7SHR.svg#a"></use></svg>
+            <span class=wide>Rankings</span>
+        </a>
+        <a 
+            href=/wiki title=Wiki>
+            <svg class="thin"><use href="/assets/svg/journals-U7LLVQYQ.svg#a"></use></svg>
+            <span class=wide>Wiki</span>
+        </a>
+        <div></div>
+    
+        <a class=log-in href="https://github.com/login/oauth/authorize?client_id=7f6709819023e9215205&amp;redirect_uri=https%3A%2F%2Fcode.golf%2Fcallback%3Fredirect_uri%3D%252Fscores%252Fall-holes%252Fall-langs%252Fall&amp;response_type=code" title="Log In">
+            <svg class="thin"><use href="/assets/svg/sign-in-alt-light-5J5Q2T6D.svg#a"></use></svg>
+            <span class=wide>Log In</span>
+        </a>
+    
+    </nav>
+</header>
+
+
+
+
+
+
+
+<main id=error>
+    <h1>500 Internal Server Error</h1>
+</main>
+
+<footer>
+    <nav>
+        <a href="//petstore.swagger.io?url=https://code.golf/api">API</a>
+        •
+        <a href=//discord.gg/eVCTkYQ>Discord</a>
+        •
+        <a href=/feeds>Feeds</a>
+        •
+        <a href=//github.com/code-golf/code-golf>Git</a>
+        •
+        <a href=/stats>Statistics</a>
+        •
+        <a href=//status.code.golf>Status</a>
+    </nav>
+</footer>
+
